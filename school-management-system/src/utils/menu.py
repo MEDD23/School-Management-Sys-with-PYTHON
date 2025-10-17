@@ -1,0 +1,17 @@
+def main_menu():
+    print("\nMain Menu")
+    print("1. Manage Students")
+    print("2. Manage Teachers")
+    print("3. Manage Courses")
+    print("4. Manage Classes")
+    print("5. Manage Enrollments")
+    print("6. Manage Grades")
+    print("7. Manage Attendance")
+    print("8. Manage Parents")
+    print("9. Manage Schedules")
+    print("10. Manage Events")
+    print("11. Manage Fees")
+    print("12. Manage Disciplinary Records")
+    print("13. Exit")
+    choice = input("Enter your choice: ")
+    return choice
